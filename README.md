@@ -1,29 +1,23 @@
-# Alma & Tinta — Biblioteca Digital
+# Mesa de Cinco
 
-![Alma & Tinta](capa.png)
+[![Mesa de Cinco](capa.jpg)](https://antoniosecret.github.io/Quiz/)
 
-A biblioteca digital de **Antônio José**: prévias, leitura online do livro completo (em texto ou nas páginas originais), estante pessoal com progresso de leitura e área do autor para publicar.
+**[Jogar agora](https://antoniosecret.github.io/Quiz/)**
 
-| Parte | Onde fica | O que faz |
-|---|---|---|
-| `index.html` | **GitHub Pages** (este repositório) | O site que os leitores abrem |
-| `apps-script/Código.gs` | **Google Apps Script** | Guarda os livros numa planilha, as capas e PDFs no Google Drive e confere a senha |
+Cinco jogos numa sala só, para até 5 pessoas, cada uma no seu celular. Crie a sala, mande o código e escolha o jogo.
 
-## Publicar no GitHub Pages
-1. **Settings → Pages**
-2. **Source:** Deploy from a branch · **Branch:** `main` · pasta `/ (root)` · **Save**
-3. Em 1–2 minutos o site fica em `https://SEU-USUARIO.github.io/alma-e-tinta/`
+| Jogo | Como é |
+|---|---|
+| Quiz | Roleta de categorias, mais de 800 perguntas e quatro modos |
+| Cinco Condenados | Tabuleiro com história: classes sorteadas, dados, escolhas e mortes |
+| Dominó | Mesa em 3D. Sem peça, passa a vez |
+| Mau-mau | Baralho em mesa 3D, com cartas especiais |
+| Dado Mentiroso | Apostas e blefe |
 
-## Atualizar o Apps Script
-1. Cole `apps-script/Código.gs` no editor do Apps Script e coloque a sua senha em `SENHA_DE_EDITOR` (a cópia deste repositório vem sem senha).
-2. **Implantar → Gerenciar implantações → ✎ Editar → Versão: Nova versão → Implantar** (nunca "Nova implantação", para o endereço não mudar).
-3. A implantação deve estar como **Executar como: Eu** e **Quem pode acessar: Qualquer pessoa**.
+Também dá para jogar tudo num aparelho só. No dominó, no mau-mau e nos dados, o computador completa a mesa.
 
-Se um dia o endereço do App da Web mudar, troque o ID na linha `const ID_DO_APPS_SCRIPT = '...'` do `index.html`.
+## Como funciona
 
+A página fica no GitHub Pages. As salas e o ranking ficam num projeto do Google Apps Script (`Codigo.gs`), no endereço que está em `config.js`.
 
-## Regras para mexer no código
-- Não use comentários nem `//`, `/*` ou `*/` dentro do `<script>` do `index.html` — o Apps Script apaga o que parece comentário e quebra o site.
-- Colunas novas da planilha entram sempre **no fim** da lista `COLS` no `Código.gs`.
-
-© 2026 Antônio José. Todos os direitos reservados. Os livros e textos são protegidos pela Lei 9.610/98.
+Feito por Antônio José.
