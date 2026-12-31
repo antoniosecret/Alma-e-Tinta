@@ -6,7 +6,7 @@
  * Ranking e histórico de perguntas: ficam nas propriedades do script.
  */
 var HORAS_SALA = 6 * 60 * 60; // segundos (6 h é o máximo do cache)
-var MAX_JOGADORES = 5;
+var MAX_JOGADORES = 10;
 
 function doGet() {
   return HtmlService.createHtmlOutputFromFile('Index')

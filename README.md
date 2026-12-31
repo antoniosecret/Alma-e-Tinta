@@ -1,29 +1,62 @@
-# Alma & Tinta — Biblioteca Digital
+# Mesa de Cinco
 
-![Alma & Tinta](capa.png)
+[![Mesa de Cinco](capa.jpg)](https://antoniosecret.github.io/Quiz/)
 
-A biblioteca digital de **Antônio José**: prévias, leitura online do livro completo (em texto ou nas páginas originais), estante pessoal com progresso de leitura e área do autor para publicar.
+**[Jogar agora](https://antoniosecret.github.io/Quiz/)**
 
-| Parte | Onde fica | O que faz |
-|---|---|---|
-| `index.html` | **GitHub Pages** (este repositório) | O site que os leitores abrem |
-| `apps-script/Código.gs` | **Google Apps Script** | Guarda os livros numa planilha, as capas e PDFs no Google Drive e confere a senha |
+Quarenta jogos numa sala só, para até 10 pessoas, cada uma no seu celular. Crie a sala, mande o código e escolha o jogo.
 
-## Publicar no GitHub Pages
-1. **Settings → Pages**
-2. **Source:** Deploy from a branch · **Branch:** `main` · pasta `/ (root)` · **Save**
-3. Em 1–2 minutos o site fica em `https://SEU-USUARIO.github.io/alma-e-tinta/`
+Na tela de escolha dá para montar uma **Noite de jogos**: três a cinco jogos seguidos, com placar e campeão.
 
-## Atualizar o Apps Script
-1. Cole `apps-script/Código.gs` no editor do Apps Script e coloque a sua senha em `SENHA_DE_EDITOR` (a cópia deste repositório vem sem senha).
-2. **Implantar → Gerenciar implantações → ✎ Editar → Versão: Nova versão → Implantar** (nunca "Nova implantação", para o endereço não mudar).
-3. A implantação deve estar como **Executar como: Eu** e **Quem pode acessar: Qualquer pessoa**.
+Para usar como aplicativo, abra o site no celular e toque em **Instalar como aplicativo**, na tela inicial.
 
-Se um dia o endereço do App da Web mudar, troque o ID na linha `const ID_DO_APPS_SCRIPT = '...'` do `index.html`.
+| Jogo | Como é |
+|---|---|
+| Truco | Paulista ou mineiro, em dupla ou um contra um, com sinais secretos |
+| Pôquer | Texas, com fichas do jogo e adversários do computador |
+| Volante Dividido | Um carro só, e cada pessoa controla uma parte |
+| Submarino | Mapa, leme, motor, radar, torpedo e reparo, um para cada um |
+| Pênaltis | Batedor e goleiro escolhem o canto em segredo |
+| Código Secreto | Dicas de uma palavra só, em times ou todos juntos |
+| Quem disse isso? | Respostas sem nome, e a mesa adivinha o autor |
+| O Farol de Santa Vela | História para uma pessoa, em 6 capítulos e 6 finais |
+| Dois Relógios | História em dupla: um em 1958, o outro hoje |
+| A Última Parada | História para uma pessoa: uma passageira some do trem, 6 capítulos e 6 finais |
+| Lobos e Vila | Papéis secretos com vidente, bruxa, caçador e cupido, a partir de 5 pessoas |
+| Telefone Desenhado | Frase vira desenho, desenho vira frase, e no fim todos veem o estrago |
+| Blefe | Invente uma mentira convincente e ache a verdade no meio |
+| Rei por um Dia | Um manda, os outros aconselham, e podem mentir |
+| Conexão Mental | A mesma pergunta para dois, e a resposta tem que ser igual |
+| Quem é o personagem? | Descubra quem é pelas pistas |
+| Leilão de Palpites | Prometa quantos consegue citar e prove contra o relógio |
+| Espião no Local | Todos sabem onde estão, menos um |
+| Os Três Macacos | Um não vê, um não ouve, um não fala, e juntos desarmam uma bomba |
+| Quiz | Roleta de categorias, mais de 800 perguntas e quatro modos |
+| O Grande Assalto | Roubo ao banco em equipe, com provas rápidas e talvez um traidor |
+| Fuga da Prisão | Cada um numa cela em 3D, e a pista está sempre na cela do outro |
+| Última Noite | Sobrevivência na cabana: de dia buscar comida, à noite defender a janela |
+| Império | Estratégia com ordens secretas e simultâneas, pactos e traição |
+| Donos da Cidade | Compra, venda, aluguel e negociação numa cidade em 3D |
+| O Caso da Mansão | Investigação com cartas que só você vê |
+| Máfia | Papéis secretos, noite, dia e votação |
+| Desarme a Bomba | Um vê a bomba em 3D, os outros têm o manual |
+| Sinuca | Bola 8 e mata-mata, em 3D e com física de verdade |
+| Leilão de Heranças | Pregão ao vivo num salão em 3D, com peças falsas, trunfos e clientes secretos |
+| Impostor | Todos sabem a palavra, menos um. Dicas, voto e blefe |
+| Desenho | Um desenha ao vivo, os outros adivinham |
+| Stop | Uma letra, seis categorias e contestação por voto |
+| Batalha Naval | Mar em 3D, três tiros por vez, de 2 a 5 pessoas |
+| Última Volta | Corrida em 3D, cada um no seu celular, com trânsito, nitro e cinco pistas |
+| Quatro Cores | Descarte por cor e número, com regras da casa |
+| Cinco Condenados | Tabuleiro com três histórias: fantasia sombria, estação espacial e piratas no fundo do mar |
+| Dominó | Mesa em 3D. Sem peça, passa a vez |
+| Mau-mau | Baralho em mesa 3D, com cartas especiais |
+| Dado Mentiroso | Apostas e blefe |
 
+Também dá para jogar tudo num aparelho só. No dominó, no mau-mau, na batalha naval e nos dados, o computador completa a mesa.
 
-## Regras para mexer no código
-- Não use comentários nem `//`, `/*` ou `*/` dentro do `<script>` do `index.html` — o Apps Script apaga o que parece comentário e quebra o site.
-- Colunas novas da planilha entram sempre **no fim** da lista `COLS` no `Código.gs`.
+## Como funciona
 
-© 2026 Antônio José. Todos os direitos reservados. Os livros e textos são protegidos pela Lei 9.610/98.
+A página fica no GitHub Pages. As salas e o ranking ficam num projeto do Google Apps Script (`Codigo.gs`), no endereço que está em `config.js`.
+
+Feito por Antônio José.
